@@ -1,6 +1,6 @@
 # 在 Chrome 手动安装 QuizMate
 
-下载 QuizMate v0.9.1 的 ZIP 安装包。可使用同一发布页提供的 SHA-256 校验文件核对下载内容。[下载 Chrome 安装包](https://github.com/SW1109/quizmate-public-docs/releases/download/v0.9.1/quizmate-development-v0.9.1.zip) · [查看发布页](https://github.com/SW1109/quizmate-public-docs/releases/tag/v0.9.1)
+下载 QuizMate v0.9.2 的 ZIP 安装包。可使用同一发布页提供的 SHA-256 校验文件核对下载内容。[下载 Chrome 安装包](https://github.com/SW1109/quizmate-public-docs/releases/download/v0.9.2/quizmate-development-v0.9.2.zip) · [查看发布页](https://github.com/SW1109/quizmate-public-docs/releases/tag/v0.9.2)
 
 1. 解压 ZIP，找到直接包含 `manifest.json` 的文件夹，并保留它。
 2. 在电脑上的 Chrome 地址栏输入 `chrome://extensions/`，打开右上角的「开发者模式」。
