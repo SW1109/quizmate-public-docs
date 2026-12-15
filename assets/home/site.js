@@ -1,3 +1,34 @@
+async function loadChromeDownload() {
+  const link = document.getElementById('chrome-download');
+  if (!link) return;
+
+  try {
+    const response = await fetch('https://api.github.com/repos/SW1109/quizmate-public-docs/releases/latest', {
+      cache: 'no-store',
+      signal: AbortSignal.timeout(4000),
+    });
+    if (!response.ok) return;
+
+    const release = await response.json();
+    const version = /^v?(\d+\.\d+\.\d+(?:\.\d+)?)$/.exec(release.tag_name);
+    if (!version || !Array.isArray(release.assets)) return;
+
+    const fileName = `quizmate-development-v${version[1]}.zip`;
+    const downloadUrl = `${link.href}/download/${release.tag_name}/${fileName}`;
+    const asset = release.assets.find(item =>
+      item.name === fileName && item.state === 'uploaded' && item.browser_download_url === downloadUrl
+    );
+    if (!asset) return;
+
+    link.href = downloadUrl;
+    link.querySelector('span').textContent = `下载 ZIP · v${version[1]}`;
+  } catch {
+    // 超时、限流或网络异常时，保留 Releases 链接。
+  }
+}
+
+void loadChromeDownload();
+
 const menu = document.querySelector('.menu');
 const header = document.querySelector('header');
 

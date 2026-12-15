@@ -4,7 +4,7 @@
 
 **QuizMate 官网：<https://sw1109.github.io/quizmate-public-docs/>** · [帮助中心](https://sw1109.github.io/quizmate-public-docs/help/)
 
-官网首页为独立静态文件 `index.html`，图片、样式和交互在 `assets/home/`，其余文档由 GitHub Pages 生成。更新 Chrome 下载时同步核对首页和 `CHROME_START.md`。
+官网首页为独立静态文件 `index.html`，图片、样式和交互在 `assets/home/`，其余文档由 GitHub Pages 生成。Chrome 下载入口自动读取 GitHub 最新正式发布。发布时上传与版本标签对应的 `quizmate-development-v<版本号>.zip`，缺少安装包或查询失败时，入口会打开 Releases 页面。
 
 | 信息 | 文档 |
 | --- | --- |
