@@ -95,3 +95,27 @@ if (CSS.supports('selector(:has(*))')) {
     }
   }, true);
 }
+
+const stage = document.querySelector('[data-scene]');
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+const showcaseScript = new URL('showcase.js?v=studio', document.currentScript.src);
+let showcaseRequested = false;
+
+function loadShowcase() {
+  if (reducedMotion.matches || showcaseRequested || location.protocol === 'file:') return;
+  showcaseRequested = true;
+  const script = document.createElement('script');
+  script.src = showcaseScript.href;
+  document.head.append(script);
+}
+
+if ('IntersectionObserver' in window) {
+  const observer = new IntersectionObserver(entries => {
+    if (entries.some(entry => entry.isIntersecting)) loadShowcase();
+  });
+  observer.observe(stage);
+  reducedMotion.addEventListener('change', () => {
+    const { top, bottom } = stage.getBoundingClientRect();
+    if (top < innerHeight && bottom > 0) loadShowcase();
+  });
+}

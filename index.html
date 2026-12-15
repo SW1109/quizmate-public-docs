@@ -7,8 +7,9 @@
   <meta name="description" content="使用 QuizMate 浏览器侧栏读题、查看参考答案与解析、回顾错题和跟进网课。查看 Chrome 与 Edge 安装教程、卡密选择与兑换方法。">
   <link rel="canonical" href="https://sw1109.github.io/quizmate-public-docs/">
   <link rel="icon" href="assets/quizmate-128.png">
-  <link rel="stylesheet" href="assets/home/site.css">
-  <script src="assets/home/site.js" defer></script>
+  <meta name="theme-color" content="#111419">
+  <link rel="stylesheet" href="assets/home/site.css?v=studio">
+  <script src="assets/home/site.js?v=studio" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#main">跳到正文</a>
@@ -28,36 +29,45 @@
   </header>
   <main id="main">
     <section class="hero" aria-labelledby="heading">
-      <div class="wrap">
+      <div class="wrap hero-intro">
+        <p class="compatibility"><span aria-hidden="true"></span> Chrome 与 Edge 浏览器扩展</p>
         <h1 id="heading">QuizMate <span>智答伴侣</span></h1>
-        <p>在浏览器侧栏查看解析，<span>复习错题，跟上网课进度。</span></p>
+        <p class="hero-lead">在浏览器侧栏看懂解题思路，随时回顾错题、继续网课。</p>
         <div class="actions">
-          <a class="btn primary" href="https://www.goofish.com/item?id=1097256831078" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-KeyRound"></use></svg>闲鱼购买卡密</a>
-          <a class="btn secondary" href="https://wzyp.cn/shop/EDJEK0HQ" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-ShoppingBag"></use></svg>链动小铺<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-ArrowUpRight"></use></svg></a>
+          <a class="btn primary" href="#install"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-Download"></use></svg>下载插件</a>
+          <a class="btn secondary" href="#plans"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-KeyRound"></use></svg>购买卡密</a>
+          <a href="guide/" class="guide-link">在线手册<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-ChevronRight"></use></svg></a>
         </div>
-        <a href="guide/" class="guide-link"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-BookOpen"></use></svg>在线操作手册<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-ChevronRight"></use></svg></a>
-        <figure class="showcase">
-          <div class="browser-bar">
-            <span class="lights" aria-hidden="true"></span>
-            <span>QuizMate 1.0.0 · 练习演示</span>
+      </div>
+      <figure class="showcase" id="showcase" aria-labelledby="showcase-caption">
+        <div class="stage" data-scene>
+          <div class="stage-grid" aria-hidden="true"></div>
+          <div class="demo">
+            <div class="demo-browser">
+              <div class="browser-bar" aria-hidden="true"><span class="lights"></span>JavaScript 基础练习</div>
+              <img class="exercise" src="assets/home/exercise.webp" width="1340" height="1292" alt="示例网页上的 JavaScript 数组方法选择题">
+            </div>
+            <img class="demo-sidebar" src="assets/home/result.webp" width="800" height="1292" alt="QuizMate 在侧栏显示 map() 的参考答案与解题依据">
+          </div>
+        </div>
+        <figcaption class="stage-caption wrap" id="showcase-caption">
+          <span><i aria-hidden="true"></i> 产品演示 · 练习侧栏</span>
+          <div class="preview-controls">
+            <button type="button" id="front-view" aria-pressed="false" hidden><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-ScanText"></use></svg>正面视角</button>
             <button type="button" class="zoom" aria-label="放大查看练习演示" title="放大查看" hidden><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-Expand"></use></svg></button>
           </div>
-          <div class="demo">
-            <img class="exercise" src="assets/home/exercise.webp" width="1340" height="1292" alt="示例网页上的 JavaScript 数组方法选择题">
-            <img src="assets/home/result.webp" width="800" height="1292" alt="QuizMate 在侧栏显示 map() 的参考答案与解题依据">
-          </div>
-        </figure>
-      </div>
+        </figcaption>
+      </figure>
     </section>
     <section class="wrap section features" id="features" aria-labelledby="features-title">
-      <h2 id="features-title">从练习到复习</h2>
+      <h2 id="features-title">把每道题学明白。</h2>
       <div class="feature-grid">
         <article><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-ScanText"></use></svg><h3>侧栏读题</h3><p>在已授权的网页上识别题目和选项。遇到图片题，可在支持的版本中使用视觉识题。</p></article>
         <article><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-CodeXml"></use></svg><h3>编程练习</h3><p>查看参考代码和思路。在支持的页面上运行样例，根据运行结果检查代码。</p></article>
         <article><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-MonitorPlay"></use></svg><h3>网课学习</h3><p>在支持的课程页查看章节，控制播放和暂停。遇到随堂练习，随时切回题目。</p></article>
         <article><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-BookOpenCheck"></use></svg><h3>错题复习</h3><p>从侧栏进入错题本，回看题目与解析。通过运行记录找回上次练习的内容。</p></article>
       </div>
-      <p class="note">上图为 1.0.0 版界面与本地演示数据。不同版本和学习平台支持的功能有所不同，答案需自行核对，最终提交由你完成。</p>
+      <p class="note">演示使用示例题目。不同版本和学习平台支持的功能有所不同，请核对答案后自行提交。</p>
     </section>
     <section id="install" class="band">
       <div class="wrap section">
@@ -115,7 +125,7 @@
       </div>
       <div class="tutorial-image" hidden></div>
     </section>
-    <section id="plans" class="band" aria-labelledby="plans-title">
+    <section id="plans" class="band plan-band" aria-labelledby="plans-title">
       <div class="wrap section">
         <h2 id="plans-title">哪种卡密适合你？</h2>
         <div class="pair">
@@ -124,7 +134,7 @@
             <p>适合希望直接开始练习的用户。兑换后使用套餐内的题库与云端服务，无需自行配置模型。题库命中也会消耗调用次数。</p>
             <div class="links">
               <a class="btn primary" href="https://www.goofish.com/item?id=1097256831078" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-KeyRound"></use></svg>闲鱼购买卡密</a>
-          <a class="btn secondary" href="https://wzyp.cn/shop/EDJEK0HQ" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-ShoppingBag"></use></svg>链动小铺<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-ArrowUpRight"></use></svg></a>
+              <a class="btn secondary" href="https://wzyp.cn/shop/EDJEK0HQ" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-ShoppingBag"></use></svg>链动小铺<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-ArrowUpRight"></use></svg></a>
             </div>
           </article>
           <article>
