@@ -2,7 +2,9 @@
 
 本仓库公开 QuizMate 浏览器扩展的隐私政策、使用条款、权限说明、帮助、更新记录和商店信息，方便用户及 Microsoft Edge Add-ons 审核人员访问。
 
-**公开文档网站：<https://sw1109.github.io/quizmate-public-docs/>**
+**QuizMate 官网：<https://sw1109.github.io/quizmate-public-docs/>** · [帮助中心](https://sw1109.github.io/quizmate-public-docs/help/)
+
+官网首页为独立静态文件 `index.html`，图片、样式和交互在 `assets/home/`，其余文档由 GitHub Pages 生成。更新 Chrome 下载时同步核对首页和 `CHROME_START.md`。
 
 | 信息 | 文档 |
 | --- | --- |

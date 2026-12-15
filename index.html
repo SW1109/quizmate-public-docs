@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QuizMate 智答伴侣 | Chrome 与 Edge 浏览器学习助手</title>
+  <meta name="description" content="使用 QuizMate 浏览器侧栏读题、查看参考答案与解析、回顾错题和跟进网课。查看 Chrome 与 Edge 安装教程、卡密选择与兑换方法。">
+  <link rel="canonical" href="https://sw1109.github.io/quizmate-public-docs/">
+  <link rel="icon" href="assets/quizmate-128.png">
+  <link rel="stylesheet" href="assets/home/site.css">
+  <script src="assets/home/site.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">跳到正文</a>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#top"><img src="assets/quizmate-128.png" alt="" width="36" height="36">QuizMate</a>
+      <nav id="links" aria-label="主要导航">
+        <a href="#features">功能介绍</a>
+        <a href="#tutorial">使用教程</a>
+        <a href="#plans">卡密选择</a>
+        <a href="#faq">常见问题</a>
+        <a href="guide/">在线手册<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-BookOpen"></use></svg></a>
+      </nav>
+      <a class="btn install" href="#install"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-Download"></use></svg>下载插件</a>
+      <button type="button" class="menu" aria-label="展开导航" aria-controls="links" aria-expanded="false" hidden><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-Menu"></use></svg><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-X"></use></svg></button>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="heading">
+      <div class="wrap">
+        <h1 id="heading">QuizMate <span>智答伴侣</span></h1>
+        <p>在浏览器侧栏查看解析，<span>复习错题，跟上网课进度。</span></p>
+        <div class="actions">
+          <a class="btn primary" href="https://www.goofish.com/item?id=1097256831078" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-KeyRound"></use></svg>闲鱼购买卡密</a>
+          <a class="btn secondary" href="https://wzyp.cn/shop/EDJEK0HQ" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-ShoppingBag"></use></svg>链动小铺<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-ArrowUpRight"></use></svg></a>
+        </div>
+        <a href="guide/" class="guide-link"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-BookOpen"></use></svg>在线操作手册<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-ChevronRight"></use></svg></a>
+        <figure class="showcase">
+          <div class="browser-bar">
+            <span class="lights" aria-hidden="true"></span>
+            <span>QuizMate 1.0.0 · 练习演示</span>
+            <button type="button" class="zoom" aria-label="放大查看练习演示" title="放大查看" hidden><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-Expand"></use></svg></button>
+          </div>
+          <div class="demo">
+            <img class="exercise" src="assets/home/exercise.webp" width="1340" height="1292" alt="示例网页上的 JavaScript 数组方法选择题">
+            <img src="assets/home/result.webp" width="800" height="1292" alt="QuizMate 在侧栏显示 map() 的参考答案与解题依据">
+          </div>
+        </figure>
+      </div>
+    </section>
+    <section class="wrap section features" id="features" aria-labelledby="features-title">
+      <h2 id="features-title">从练习到复习</h2>
+      <div class="feature-grid">
+        <article><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-ScanText"></use></svg><h3>侧栏读题</h3><p>在已授权的网页上识别题目和选项。遇到图片题，可在支持的版本中使用视觉识题。</p></article>
+        <article><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-CodeXml"></use></svg><h3>编程练习</h3><p>查看参考代码和思路。在支持的页面上运行样例，根据运行结果检查代码。</p></article>
+        <article><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-MonitorPlay"></use></svg><h3>网课学习</h3><p>在支持的课程页查看章节，控制播放和暂停。遇到随堂练习，随时切回题目。</p></article>
+        <article><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-BookOpenCheck"></use></svg><h3>错题复习</h3><p>从侧栏进入错题本，回看题目与解析。通过运行记录找回上次练习的内容。</p></article>
+      </div>
+      <p class="note">上图为 1.0.0 版界面与本地演示数据。不同版本和学习平台支持的功能有所不同，答案需自行核对，最终提交由你完成。</p>
+    </section>
+    <section id="install" class="band">
+      <div class="wrap section">
+        <h2>下载与安装</h2>
+        <div class="pair">
+          <article>
+            <h3>Microsoft Edge</h3>
+            <p>打开扩展商店，确认发布者为 Nexly 光年数智工作室，点击「获取」并添加扩展。</p>
+            <div class="links">
+              <a class="btn primary" href="https://microsoftedge.microsoft.com/addons/detail/quizmate/nmkgnejillemkmplbkcklhdcfkgefoce?hl=zh-CN" target="_blank" rel="noopener noreferrer">前往 Edge 商店<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-ArrowUpRight"></use></svg></a>
+              <a href="edge-start/">图文教程<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-ChevronRight"></use></svg></a>
+            </div>
+          </article>
+          <article>
+            <h3>Google Chrome</h3>
+            <p>解压安装包，打开 <code>chrome://extensions/</code>，开启「开发者模式」，加载包含 <code>manifest.json</code> 的文件夹。</p>
+            <div class="links">
+              <a class="btn primary" href="https://github.com/SW1109/quizmate-public-docs/releases/download/v0.9.3/quizmate-development-v0.9.3.zip"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-Download"></use></svg>下载 ZIP · v0.9.3</a>
+              <a href="CHROME_START.html">安装与更新<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-ChevronRight"></use></svg></a>
+            </div>
+          </article>
+        </div>
+        <div class="versions">
+          <a href="https://github.com/SW1109/quizmate-public-docs/releases" target="_blank" rel="noopener noreferrer">GitHub Releases · 全部版本与校验文件<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-ArrowUpRight"></use></svg></a>
+        </div>
+      </div>
+    </section>
+    <section id="tutorial" class="wrap section tutorial" aria-labelledby="tutorial-title">
+      <div>
+        <h2 id="tutorial-title">第一次使用</h2>
+        <p>打开已登录的练习网页，在浏览器的扩展菜单中选择 QuizMate。</p>
+        <div class="steps">
+          <details name="tutorial" open>
+            <summary><span>01</span>兑换卡密<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-ChevronRight"></use></svg></summary>
+            <p>在侧栏「首次使用」中粘贴完整卡密，点击「兑换卡密」。官方服务卡会自动配置服务。时长卡用户还需在设置中连接自己的 API 或本地服务。</p>
+            <img loading="lazy" src="assets/home/redeem.webp" width="800" height="1840" alt="侧栏首次使用中的卡密输入框和兑换按钮">
+          </details>
+          <details name="tutorial">
+            <summary><span>02</span>确认数据使用范围<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-ChevronRight"></use></svg></summary>
+            <p>阅读数据说明，确认哪些内容将发送给所选服务。确认同意后启用。若浏览器提示网站权限，只授权你正在练习的网站。</p>
+            <img loading="lazy" src="assets/home/consent.webp" width="800" height="1840" alt="数据使用说明及确认选项">
+          </details>
+          <details name="tutorial">
+            <summary><span>03</span>读取当前题目<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-ChevronRight"></use></svg></summary>
+            <p>核对侧栏中的网页和题干。切换题目后若内容未更新，点击「重新读取题目」。想先看解析，可选择「只看答案」。</p>
+            <img loading="lazy" src="assets/home/ready.webp" width="800" height="1840" alt="侧栏显示当前题目和只看答案入口">
+          </details>
+          <details name="tutorial">
+            <summary><span>04</span>核对答案与解析<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-ChevronRight"></use></svg></summary>
+            <p>展开「解题依据」，对照原题与选项。确认后可选择填入或自行作答。只在允许辅助学习的场景中使用。</p>
+            <img loading="lazy" src="assets/home/result.webp" width="800" height="1292" alt="展开解题依据后的侧栏">
+          </details>
+        </div>
+        <a class="manual" href="guide/"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-BookOpen"></use></svg>查看完整操作手册<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-ArrowRight"></use></svg></a>
+      </div>
+      <div class="tutorial-image" hidden></div>
+    </section>
+    <section id="plans" class="band" aria-labelledby="plans-title">
+      <div class="wrap section">
+        <h2 id="plans-title">哪种卡密适合你？</h2>
+        <div class="pair">
+          <article>
+            <h3>官方服务卡</h3>
+            <p>适合希望直接开始练习的用户。兑换后使用套餐内的题库与云端服务，无需自行配置模型。题库命中也会消耗调用次数。</p>
+            <div class="links">
+              <a class="btn primary" href="https://www.goofish.com/item?id=1097256831078" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-KeyRound"></use></svg>闲鱼购买卡密</a>
+          <a class="btn secondary" href="https://wzyp.cn/shop/EDJEK0HQ" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-ShoppingBag"></use></svg>链动小铺<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-ArrowUpRight"></use></svg></a>
+            </div>
+          </article>
+          <article>
+            <h3>自配服务时长卡</h3>
+            <p>适合已有 API 或本地 CLI 的用户。按激活后的有效期使用，需自行配置连接，第三方模型费用另计。</p>
+            <div class="links">
+              <a class="btn secondary" href="https://www.goofish.com/item?id=1099305129914" target="_blank" rel="noopener noreferrer">闲鱼 · 7 天卡<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-ArrowUpRight"></use></svg></a>
+              <a class="btn secondary" href="https://www.goofish.com/item?id=1100385376999" target="_blank" rel="noopener noreferrer">闲鱼 · 30 天卡<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-ArrowUpRight"></use></svg></a>
+            </div>
+          </article>
+        </div>
+        <p class="note">购买前请核对商品名称、适用题库、次数和有效期。价格、库存与售后以各店铺商品页为准。</p>
+      </div>
+    </section>
+    <section id="faq" class="wrap section faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">常见问题</h2>
+      <details><summary>网页没有识别出题目怎么办？<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-Plus"></use></svg></summary><p>先确认题目已加载完成，侧栏显示的是当前网页。打开「网页工具」检查网站授权，再重新读取。部分内嵌页面需要额外授权，平台适配情况可查阅<a href="guide/">操作手册</a>。</p></details>
+      <details><summary>一次练习会用掉多少次额度？<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-Plus"></use></svg></summary><p>读取题目与请求答案是两步。使用官方服务获取答案时，题库命中也会计次。一次「开始练习」可能处理多道题，可先用「只看答案」试一道，并到「卡密与授权」核对剩余次数。</p></details>
+      <details><summary>换电脑后还能用原卡密吗？<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-Plus"></use></svg></summary><p>在原设备打开「卡密与授权」，点击对应卡的「解绑设备」。成功后在新设备重新兑换。有效期从首次激活起连续计算，解绑不会暂停计时。若找不到解绑入口，请<a href="support/">联系支持</a>。</p></details>
+      <details><summary>侧栏里的题目会发往哪里？<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-Plus"></use></svg></summary><p>启用服务并请求解答时，题目等必要内容会交给所选服务处理。请先查看<a href="privacy/">隐私政策</a>和<a href="permissions/">权限说明</a>，避免在题目或反馈中填写个人隐私、密钥和完整卡密。</p></details>
+      <a class="manual" href="support/">获取帮助与反馈<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-ArrowRight"></use></svg></a>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <a class="brand" href="#top"><img src="assets/quizmate-128.png" alt="" width="36" height="36">QuizMate</a>
+      <div class="foot-links">
+        <a href="help/">帮助中心</a><a href="guide/">操作手册</a><a href="changelog/">更新记录</a><a href="privacy/">隐私政策</a>
+        <a href="permissions/">权限说明</a><a href="terms/">使用条款</a><a href="support/">联系支持</a>
+      </div>
+      <small>Nexly 光年数智工作室</small>
+    </div>
+  </footer>
+  <dialog aria-label="练习演示大图">
+    <form method="dialog"><button aria-label="关闭大图" title="关闭"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-X"></use></svg></button></form>
+  </dialog>
+  <!-- Lucide Icons, see assets/home/lucide-license.txt -->
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" class="sprites">
+    <symbol id="i-Download" viewBox="0 0 24 24"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></symbol>
+    <symbol id="i-ArrowUpRight" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
+    <symbol id="i-BookOpen" viewBox="0 0 24 24"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></symbol>
+    <symbol id="i-Menu" viewBox="0 0 24 24"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></symbol>
+    <symbol id="i-ScanText" viewBox="0 0 24 24"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M7 8h8"/><path d="M7 12h10"/><path d="M7 16h6"/></symbol>
+    <symbol id="i-CodeXml" viewBox="0 0 24 24"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></symbol>
+    <symbol id="i-MonitorPlay" viewBox="0 0 24 24"><path d="M15.033 9.44a.647.647 0 0 1 0 1.12l-4.065 2.352a.645.645 0 0 1-.968-.56V7.648a.645.645 0 0 1 .967-.56z"/><path d="M12 17v4"/><path d="M8 21h8"/><rect x="2" y="3" width="20" height="14" rx="2"/></symbol>
+    <symbol id="i-BookOpenCheck" viewBox="0 0 24 24"><path d="M12 21V7"/><path d="m16 12 2 2 4-4"/><path d="M22 6V4a1 1 0 0 0-1-1h-5a4 4 0 0 0-4 4 4 4 0 0 0-4-4H3a1 1 0 0 0-1 1v13a1 1 0 0 0 1 1h6a3 3 0 0 1 3 3 3 3 0 0 1 3-3h6a1 1 0 0 0 1-1v-1.3"/></symbol>
+    <symbol id="i-ChevronRight" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+    <symbol id="i-Plus" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></symbol>
+    <symbol id="i-KeyRound" viewBox="0 0 24 24"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z"/><circle cx="16.5" cy="7.5" r=".5" fill="currentColor"/></symbol>
+    <symbol id="i-X" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+    <symbol id="i-Expand" viewBox="0 0 24 24"><path d="m15 15 6 6"/><path d="m15 9 6-6"/><path d="M21 16v5h-5"/><path d="M21 8V3h-5"/><path d="M3 16v5h5"/><path d="m3 21 6-6"/><path d="M3 8V3h5"/><path d="M9 9 3 3"/></symbol>
+    <symbol id="i-ShoppingBag" viewBox="0 0 24 24"><path d="M16 10a4 4 0 0 1-8 0"/><path d="M3.103 6.034h17.794"/><path d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z"/></symbol>
+    <symbol id="i-ArrowRight" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+  </svg>
+</body>
+</html>

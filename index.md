@@ -1,8 +1,10 @@
 ---
 layout: page
 title: QuizMate 使用帮助
-permalink: /
+permalink: /help/
 ---
+
+[返回 QuizMate 官网](/quizmate-public-docs/) · [安装与使用教程](/quizmate-public-docs/#tutorial) · [查看卡密类型](/quizmate-public-docs/#plans)
 
 第一次使用从 [Edge 安装到首次使用](EDGE_START.md) 开始；已有卡密时，可直接查看 [完整操作手册](GUIDE.md)。
 
