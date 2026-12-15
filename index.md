@@ -10,11 +10,11 @@ permalink: /help/
 
 Chrome 用户可以下载 ZIP 并在开发者模式加载扩展程序。[Chrome 下载与安装](CHROME_START.md)
 
-当前图文手册按 **0.9.0** 编写，更新于 **2026 年 11 月 13 日**。同日核对时，Edge 商店仍为 **0.8.1**，教程中提供了按钮名称对照。
+当前图文手册按 **1.0.1** 编写，更新于 **2026 年 12 月 15 日**。
 
 [在 Microsoft Edge 商店查看 QuizMate](https://microsoftedge.microsoft.com/addons/detail/quizmate/nmkgnejillemkmplbkcklhdcfkgefoce?hl=zh-CN)。名称为 **QuizMate · 智答伴侣**，发布者为 **Nexly 光年数智工作室**。
 
-<figure class="guide-figure"><a href="/quizmate-public-docs/assets/guide/v0.9.0/workspace.png"><img src="/quizmate-public-docs/assets/guide/v0.9.0/workspace.png" alt="QuizMate 0.9.0 工作台" width="1280" height="900"></a><figcaption>0.9.0 真实界面，使用本地演示数据。点击图片可查看原图。</figcaption></figure>
+<figure class="guide-figure sidebar"><a href="/quizmate-public-docs/assets/home/ready.webp"><img src="/quizmate-public-docs/assets/home/ready.webp" alt="QuizMate 侧栏准备就绪界面" width="400" height="920"></a><figcaption>最新学习侧栏界面（使用本地演示数据）。点击图片可查看原图。</figcaption></figure>
 
 ## 常用文档
 
@@ -28,4 +28,4 @@ Chrome 用户可以下载 ZIP 并在开发者模式加载扩展程序。[Chrome 
 | 反馈使用问题 | [帮助与支持](SUPPORT.md) |
 | 查看版本变化 | [更新记录](CHANGELOG.md) |
 
-“官方服务”是 QuizMate 的服务模式名称。官方卡按套餐使用题库与模型；时长卡用于用户自己的 API 或本地 CLI。最终提交由用户在网页完成。
+“官方题库服务”是 QuizMate 的服务模式名称。官方卡按套餐使用题库检索与后台默认核对服务；时长卡用于用户自己的自定义接口或本地服务。最终提交由用户在网页完成。

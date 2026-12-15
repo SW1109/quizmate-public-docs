@@ -23,6 +23,6 @@
 
 维护者：[SW1109](https://github.com/SW1109)。一般问题可通过本仓库 [Issues](https://github.com/SW1109/quizmate-public-docs/issues) 反馈。
 
-本仓库不提供插件源码、后台源码、题库内容、卡密或模型密钥。公开文档不改变插件及相关服务的代码许可或访问权限。
+本仓库不提供插件源码、后台源码、题库内容、卡密或接口密钥。公开文档不改变插件及相关服务的代码许可或访问权限。
 
-插件操作手册和 Edge 图文教程说明侧栏设置、卡密、模型连接和中断恢复。图片以各文件标注版本为准。Chrome 手动安装 ZIP 通过 [GitHub Releases](https://github.com/SW1109/quizmate-public-docs/releases) 发布。
+插件操作手册和 Edge 图文教程说明侧栏设置、卡密兑换、使用方式选择和中断恢复。图片以各文件标注版本为准。Chrome 手动安装 ZIP 通过 [GitHub Releases](https://github.com/SW1109/quizmate-public-docs/releases) 发布。
