@@ -13,7 +13,7 @@ async function loadChromeDownload() {
     const version = /^v?(\d+\.\d+\.\d+(?:\.\d+)?)$/.exec(release.tag_name);
     if (!version || !Array.isArray(release.assets)) return;
 
-    const fileName = `quizmate-development-v${version[1]}.zip`;
+    const fileName = `quizmate-protected-v${version[1]}.zip`;
     const downloadUrl = `${link.href}/download/${release.tag_name}/${fileName}`;
     const asset = release.assets.find(item =>
       item.name === fileName && item.state === 'uploaded' && item.browser_download_url === downloadUrl

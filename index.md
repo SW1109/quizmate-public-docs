@@ -10,7 +10,7 @@ permalink: /help/
 
 Chrome 用户可以下载 ZIP 并在开发者模式加载扩展程序。[Chrome 下载与安装](CHROME_START.md)
 
-当前图文手册按 **1.0.1** 编写，更新于 **2026 年 12 月 15 日**。
+当前图文手册按 **1.0.2** 编写，更新于 **2026 年 12 月 21 日**。
 
 [在 Microsoft Edge 商店查看 QuizMate](https://microsoftedge.microsoft.com/addons/detail/quizmate/nmkgnejillemkmplbkcklhdcfkgefoce?hl=zh-CN)。名称为 **QuizMate · 智答伴侣**，发布者为 **Nexly 光年数智工作室**。
 

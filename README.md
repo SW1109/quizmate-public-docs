@@ -4,7 +4,7 @@
 
 **QuizMate 官网：<https://sw1109.github.io/quizmate-public-docs/>** · [帮助中心](https://sw1109.github.io/quizmate-public-docs/help/)
 
-官网首页为独立静态文件 `index.html`，图片、样式和交互在 `assets/home/`，其余文档由 GitHub Pages 生成。Chrome 下载入口自动读取 GitHub 最新正式发布。发布时上传与版本标签对应的 `quizmate-development-v<版本号>.zip`，缺少安装包或查询失败时，入口会打开 Releases 页面。
+官网首页为独立静态文件 `index.html`，图片、样式和交互在 `assets/home/`，其余文档由 GitHub Pages 生成。Chrome 下载入口自动读取 GitHub 最新正式发布。发布时上传与版本标签对应的加固包 `quizmate-protected-v<版本号>.zip`（严禁上传未混淆开发包到公开仓库发布页），缺少安装包或查询失败时，入口会打开 Releases 页面。
 
 修改首页 3D 场景后，运行 `npm ci` 和 `npm run build`，提交更新后的 `assets/home/showcase.js`。GitHub Pages 直接发布静态文件。
 
