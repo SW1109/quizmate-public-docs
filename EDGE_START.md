@@ -4,7 +4,7 @@ title: Edge 安装到使用
 permalink: /edge-start/
 ---
 
-适用于 Windows / macOS 的 Microsoft Edge 电脑版。更新于 **2026 年 12 月 21 日**，适用插件 **1.0.2**。
+适用于 Windows / macOS 的 Microsoft Edge 电脑版。更新于 **2026 年 12 月 22 日**，适用插件 **1.0.3**。
 
 本文按官方服务卡的使用流程说明。准备一张有效卡密和一个已登录的练习网页，即可从下面开始。官方网站见 [QuizMate 官网](https://sw1109.github.io/quizmate-public-docs/)；自配接口或本地服务用户完成安装后，按[完整操作手册](GUIDE.md)配置自己的服务。
 

@@ -5,9 +5,9 @@ permalink: /support/
 
 # 帮助与支持
 
-维护者：[SW1109](https://github.com/SW1109)。更新日期：2026 年 12 月 21 日。
+维护者：[SW1109](https://github.com/SW1109)。更新日期：2026 年 12 月 22 日。
 
-首次使用请看 [Edge 安装到首次使用](EDGE_START.md)；Chrome 手动安装请看 [Chrome 下载与安装](CHROME_START.md)；设置、网课和错误恢复请看 [1.0.2 图文手册](GUIDE.md)。
+首次使用请看 [Edge 安装到首次使用](EDGE_START.md)；Chrome 手动安装请看 [Chrome 下载与安装](CHROME_START.md)；设置、网课和错误恢复请看 [1.0.3 图文手册](GUIDE.md)。
 
 网页读取失败时，先用侧栏“重新读取网页”核对题面；内嵌页面先点击“授权内嵌考试域”；连接或卡密问题点“检查连接与卡密”。重新读取不消耗次数。任务过程中保留原题目标签，关闭或刷新可能造成中断。
 
