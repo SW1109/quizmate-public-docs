@@ -1,5 +1,5 @@
 import {
-  AmbientLight, CanvasTexture, Color, DirectionalLight, Fog, GridHelper, Group,
+  AmbientLight, CanvasTexture, DirectionalLight, Group,
   Mesh, MeshBasicMaterial, MeshStandardMaterial, PerspectiveCamera,
   PlaneGeometry, Scene, SRGBColorSpace, WebGLRenderer,
 } from 'three';
@@ -71,18 +71,12 @@ async function mountShowcase() {
   if (motion.matches) return;
 
   const scene = new Scene();
-  scene.fog = new Fog(new Color('#111419'), 12, 30);
   const camera = new PerspectiveCamera(33, 1, 1, 64);
   const renderer = new WebGLRenderer({ alpha: true, antialias: true, powerPreference: 'low-power' });
   renderer.domElement.setAttribute('aria-hidden', 'true');
-  renderer.setClearColor(0x111419, 0);
-  const grid = new GridHelper(41, 48, '#49746a', '#234039');
-  grid.material.transparent = true;
-  grid.material.opacity = .55;
-  grid.position.set(0, -2.54, -1.5);
-  scene.add(grid);
-  scene.add(new AmbientLight(0xf1fffa, 2.4));
-  const light = new DirectionalLight(0xc1ffe6, 2.1);
+  renderer.setClearColor(0x08090c, 0);
+  scene.add(new AmbientLight(0xf5f7ff, 2.4));
+  const light = new DirectionalLight(0xc1cfff, 2.1);
   light.position.set(-3, 6, 5);
   scene.add(light);
 

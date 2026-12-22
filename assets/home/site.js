@@ -98,7 +98,7 @@ if (CSS.supports('selector(:has(*))')) {
 
 const stage = document.querySelector('[data-scene]');
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
-const showcaseScript = new URL('showcase.js?v=studio', document.currentScript.src);
+const showcaseScript = new URL('showcase.js?v=signal', document.currentScript.src);
 let showcaseRequested = false;
 
 function loadShowcase() {
