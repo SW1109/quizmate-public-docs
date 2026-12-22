@@ -110,6 +110,23 @@ function loadShowcase() {
 }
 
 if ('IntersectionObserver' in window) {
+  const hero = document.querySelector('.hero');
+  const visibility = new IntersectionObserver(([entry]) => {
+    hero.classList.toggle('paused', !entry.isIntersecting);
+  });
+  visibility.observe(hero);
+
+  const reveal = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      reveal.unobserve(entry.target);
+      if (reducedMotion.matches) continue;
+      entry.target.classList.add('entered');
+      entry.target.addEventListener('animationend', () => entry.target.classList.remove('entered'), { once: true });
+    }
+  });
+  document.querySelectorAll('.section h2, .section article').forEach(item => reveal.observe(item));
+
   const observer = new IntersectionObserver(entries => {
     if (entries.some(entry => entry.isIntersecting)) loadShowcase();
   });
